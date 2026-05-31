@@ -105,8 +105,3 @@ This project demonstrates:
 - Binary classification with logistic regression
 - Model performance evaluation and visualization
 
----
-
-**Author**: Data Science Project  
-**Date**: June 2026  
-**Status**: Complete
