@@ -1,0 +1,26 @@
+StudyHours,Attendance,GPA,PreviousScore, ParticipationLevel ,TeacherRating,FinalGrade
+5,85,3.5,78,High,Good,Pass
+6,90,3.8,85,Medium,Good,Pass
+4,75,2.9,65,Low,Average,Fail
+7,95,3.9,92,High,Good,Pass
+5,85,3.5,78,High,Good,Pass
+3,60,,55,Low,Poor,Fail
+6,90,3.8,85,Medium,Good,Pass
+8,98,4.0,95,High,Good,Pass
+4,70,,60,Low,Average,Fail
+5,88,3.6,80,Medium,Good,Pass
+6,92,3.7,84,High,Good,Pass
+3,65,2.5,,Low,Poor,Fail
+7,94,3.9,90,High,Good,Pass
+5,80,3.3,72,Medium,Average,Pass
+4,75,2.9,65,Low,Average,Fail
+6,90,3.8,85,Medium,Good,Pass
+8,98,4.0,95,High,Good,Pass
+5,,3.5,78,High,Good,Pass
+3,62,2.4,58,Low,Poor,Fail
+7,95,3.9,92,High,Good,Pass
+5,85,3.5,78,High,Good,Pass
+6,90,3.8,85,Medium,Good,Pass
+4,75,2.9,65,Low,Average,Fail
+8,97,3.95,94,High,Good,Pass
+5,86,3.55,79,High,Good,Pass
